@@ -1,0 +1,59 @@
+* {
+  margin: 0%;
+  padding: 0%;
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+  width: 100%;
+}
+
+main {
+  height: 100%;
+  width: 100%;
+  display: flex;
+  gap: 1rem;
+  padding: 1.5rem;
+}
+
+main .left,
+main .right {
+  flex-basis: 50%;
+  height: 100%;
+  border-radius: 0.7rem;
+}
+
+main .left {
+  background-color: black;
+  position: relative;
+}
+main .left .review-btn {
+  position: absolute;
+  bottom: 1rem;
+  right: 1rem;
+  background-color: rgb(219, 219, 255);
+  color: black;
+  padding: 0.5rem 2rem;
+  cursor: pointer;
+  font-weight: 500;
+  user-select: none;
+  border-radius: 0.5rem;
+}
+
+.left .code,
+.code pre,
+.code pre code {
+  height: 100%;
+  width: 100%;
+  margin: 0;
+  border-radius: 0.7rem;
+}
+
+main .right {
+  background-color: #343434;
+  padding: 1rem 2rem;
+  overflow: auto;
+}
